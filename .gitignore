@@ -1,0 +1,53 @@
+# Operating system and editor files
+.DS_Store
+.atom/
+.history
+.svn/
+.swiftpm/
+*.swp
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Logs and temporary files
+*.class
+*.log
+*.pyc
+.build/
+.buildlog/
+migrate_working_dir/
+
+# Flutter / Dart / Pub
+.dart_tool/
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+/build/
+/coverage/
+
+# FVM (keep only .fvmrc in version control)
+.fvm/flutter_sdk
+
+# Android build outputs
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Obfuscation and symbolication outputs
+app.*.map.json
+app.*.symbols
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+android/key.properties

@@ -1,0 +1,4 @@
+enum RadioType {
+  am,
+  fm,
+}
